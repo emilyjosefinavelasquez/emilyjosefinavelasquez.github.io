@@ -1,0 +1,37 @@
+/* Colors and fonts shared by every page. Change a value here and the whole site follows. */
+:root {
+  color-scheme: light;
+  --bg: #EEF3F2;
+  --surface: #E1EBE9;
+  --fg: #0C2733;
+  --muted: #4B6670;
+  --line: #C3D3D1;
+  --accent: #0B6F80;
+  --on-accent: #FFFFFF;
+
+  --display: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "Spectral", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0A1A21;
+    --surface: #112830;
+    --fg: #E4EFED;
+    --muted: #93AEB3;
+    --line: #20383F;
+    --accent: #58C4D2;
+    --on-accent: #06181D;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0A1A21;
+  --surface: #112830;
+  --fg: #E4EFED;
+  --muted: #93AEB3;
+  --line: #20383F;
+  --accent: #58C4D2;
+  --on-accent: #06181D;
+  color-scheme: dark;
+}
