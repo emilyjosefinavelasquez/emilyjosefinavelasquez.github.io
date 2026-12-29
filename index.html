@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Emily Josefina Velasquez</title>
 <meta name="claude:search" content="A personal portfolio page for a recent environmental science graduate, listing research papers, essays and course writing with links to read each one in full. Teal and serif typography, a drawn diatom shell beside the name, and filters for research, writing and coursework. Also called a writing portfolio or work samples site.">
-<meta name="description" content="Writing and research portfolio: honors thesis, published research, essays on AI access and Mozambique's LNG methane, and course papers, each readable in full.">
+<meta name="description" content="Writing and research portfolio: honors thesis, published research, essays on AI access and Mozambique's LNG methane, community projects in Mozambique, and course papers, each readable in full.">
 <meta property="og:title" content="Emily Josefina Velasquez">
 <meta property="og:description" content="Writing and research portfolio. Read the full essays and papers.">
 <meta property="og:type" content="website">
@@ -78,6 +78,10 @@ p { margin: 0; }
   .work { grid-template-columns: 170px minmax(0, 1fr); }
 }
 
+/* project photos */
+.photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; max-width: 680px; margin-top: 6px; }
+.photos img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px; display: block; background: var(--surface); }
+
 /* recognition */
 .recog { margin-top: 56px; }
 .recog ul { list-style: none; margin: 0; padding: 0; }
@@ -112,16 +116,17 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
     <nav aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#recognition">Recognition</a>
+      <a href="#press">In the news</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <section class="hero" aria-labelledby="name">
     <div>
-      <p class="label">Environmental science · Hawaiʻi · Mozambique</p>
+      <p class="label">Ocean science and policy · Hawaiʻi · Mozambique · California</p>
       <h1 id="name"><span>Emily Josefina</span><span>Velasquez</span></h1>
       <p class="tag">Polymathic by training and nimble by necessity.</p>
-      <p class="about">B.S. in Global Environmental Science from the University of Hawaiʻi at Mānoa, cum laude. My research covers ocean silica, invasive algae and coastal systems. My writing covers science, education and what changes for the Global South.</p>
+      <p class="about">B.S. in Global Environmental Science from the University of Hawaiʻi at Mānoa, cum laude. I have done research on ocean nutrients and microbes, invasive algae in the Galápagos, and flooding in Mozambique. I write about science, education and what changes for the Global South.</p>
     </div>
     <canvas id="diatom" width="880" height="880" role="img" aria-label="Drawing of a diatom shell with rings of pores"></canvas>
   </section>
@@ -133,6 +138,7 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="research" aria-pressed="false">Research</button>
         <button type="button" data-filter="writing" aria-pressed="false">Writing</button>
+        <button type="button" data-filter="projects" aria-pressed="false">Projects</button>
         <button type="button" data-filter="coursework" aria-pressed="false">Coursework</button>
       </div>
     </div>
@@ -145,21 +151,22 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
         <p class="desc">Tests whether rice husks could serve as a low-cost silica source for diatoms and diatom-diazotroph associations in nutrient-poor ocean water. Compares husks with and without lignin-iron coatings to see how the coating changes silica dissolution and diatom silica uptake, with implications for ocean fertilization as a climate tool.</p>
         <div class="extras">
           <span class="chip hi">Honors Thesis Prize</span>
-          <a href="#contact">Full text on request</a>
+          <a href="https://scholarspace.manoa.hawaii.edu/items/b77f4bcc-5ad6-43c3-afba-48086dce26d9" target="_blank" rel="noopener">Read the thesis on ScholarSpace</a>
         </div>
       </div>
     </article>
 
     <article class="work lead" data-kind="research">
-      <div class="meta"><span class="when">2024</span><span class="label">Research paper</span></div>
+      <div class="meta"><span class="when">2024–2026</span><span class="label">Research paper</span></div>
       <div class="body">
-        <h3>Assessing the impacts of Caulerpa racemosa on sand dwelling benthic invertebrates in the Galápagos</h3>
+        <h3>Assessing the impacts of <em>Caulerpa racemosa</em> on sand-dwelling benthic invertebrates in the Galápagos</h3>
         <p class="cite">Velasquez, E. J. Galápagos Undergraduate Research Program, UH Mānoa and the Charles Darwin Foundation. Mentors: I. Keith, C. Litton, J. Fumo.</p>
-        <p class="desc">Field study of how the green alga <em>Caulerpa racemosa</em>, which behaves invasively in the Galápagos, affects invertebrates in shallow sandy habitats. Sediment samples and percent-cover images were collected along transects, and invertebrates were counted to class under a microscope.</p>
+        <p class="desc">Field study of how the green alga <em>Caulerpa racemosa</em>, which behaves invasively in the Galápagos, affects invertebrates in shallow sandy habitats. Sediment samples and percent-cover images were collected along transects, and invertebrates were counted to class under a microscope. The revised manuscript, which went through review and is in the process of being published in <em>Management of Biological Invasions</em>, replaces the first version.</p>
         <div class="extras">
-          <span class="chip">Mānoa Horizons Journal</span>
-          <span class="chip">Revised manuscript under review, Management of Biological Invasions</span>
-          <a href="https://scholarspace.manoa.hawaii.edu/items/b99d3bec-2e2e-4319-9d6a-14fba53a3055" target="_blank" rel="noopener">Read on ScholarSpace</a>
+          <span class="chip hi">Management of Biological Invasions</span>
+          <a href="galapagos-caulerpa-manuscript.html">Read the revised manuscript</a>
+          <span class="chip">20 min read</span>
+          <a href="https://scholarspace.manoa.hawaii.edu/items/b99d3bec-2e2e-4319-9d6a-14fba53a3055" target="_blank" rel="noopener">First version on ScholarSpace</a>
         </div>
       </div>
     </article>
@@ -190,12 +197,62 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
       </div>
     </article>
 
+    <article class="work lead" data-kind="projects">
+      <div class="meta"><span class="when">2026</span><span class="label">Community project</span></div>
+      <div class="body">
+        <h3>Flood study in Marracuene, Mozambique</h3>
+        <p class="cite">Project lead. With Dúlia Liquidão, field lead, and Elo, photographer.</p>
+        <p class="desc">In January 2026 the worst floods in a generation hit Marracuene. Ten months later, families in one zone were still living in standing water. We are interviewing 30 households about their homes, income, health and the help they received, and asking partners to cover a food and hygiene kit for each family, about USD 19 each. The findings go to the community, local authorities and partners, and into an article for international publication.</p>
+        <div class="photos">
+          <img src="assets/img/marracuene-1.jpg" width="1400" height="933" loading="lazy" alt="A flooded street in the FACIM zone of Marracuene, lined with concrete walls and covered in green algae.">
+          <img src="assets/img/marracuene-2.jpg" width="1400" height="933" loading="lazy" alt="A woman steps across tires and a plank to cross standing water beside a concrete wall.">
+          <img src="assets/img/marracuene-4.jpg" width="1400" height="933" loading="lazy" alt="A house with floodwater standing around its walls.">
+        </div>
+        <div class="extras">
+          <a href="marracuene-funding-request.html">Read the funding request</a>
+          <span class="chip">5 min read</span>
+          <span class="chip">Draft</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="projects">
+      <div class="meta"><span class="when">2026</span><span class="label">Community project</span></div>
+      <div class="body">
+        <h3>Supporting a school for deaf children in Maputo</h3>
+        <p class="cite">Independent project.</p>
+        <p class="desc">After visiting the school, I wrote the teachers a set of options for the problems they raised: textbooks built for children who sign first and read Portuguese second, getting to school, unreliable power and internet, selling what students make in the trades workshops, and reaching deaf children who are not in school. Each has a free first step, a next step, and a larger one that would need a funder, with rough costs and possible partners. The school decides where to start.</p>
+        <div class="photos">
+          <img src="assets/img/escola-1.jpg" width="1400" height="933" loading="lazy" alt="Students and a teacher doing stretching exercises together on the school's outdoor court.">
+          <img src="assets/img/escola-2.jpg" width="1400" height="933" loading="lazy" alt="A morning exercise session on the school's outdoor court, with students in rows and teachers standing at the sides.">
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="research">
+      <div class="meta"><span class="when">2023</span><span class="label">Internship report</span></div>
+      <div class="body">
+        <h3>An internship at the Bazaruto Center for Scientific Studies</h3>
+        <p class="cite">Velasquez, E. J. BIOL 400 Ocean Internships, UH Mānoa. Benguerra Island, Mozambique.</p>
+        <p class="desc">A month at an ocean observatory in the Bazaruto Archipelago, on a current-measurement project run with a South African research vessel. Helped deploy instruments, took water samples across spring and neap tides, ran species surveys and monthly dives, tagged fish, and sorted beach cleanup debris by where it came from.</p>
+        <div class="extras">
+          <a href="bcss-internship-report.html">Read the full report</a>
+          <span class="chip">5 min read</span>
+          <a href="https://bcssmz.org/emily-review-scientific-training-program/" target="_blank" rel="noopener">BCSS’s write-up of the program</a>
+        </div>
+      </div>
+    </article>
+
     <article class="work" data-kind="writing">
       <div class="meta"><span class="when">From 2023</span><span class="label">Features</span></div>
       <div class="body">
         <h3>Seawords, the Marine Option Program newsletter</h3>
         <p class="cite">UH Mānoa Marine Option Program. Monthly articles.</p>
         <p class="desc">Wrote features for the monthly newsletter that reaches students and faculty across the ten-campus UH system. Includes the Creature of the Month column, such as a profile of the narwhal and its spiral tusk.</p>
+        <div class="extras">
+          <a href="hydrothermal-vents-new-ecosystem.html">Read an article: New Ecosystem Discovered Underneath Hydrothermal Vents</a>
+          <span class="chip">2 min read</span>
+        </div>
       </div>
     </article>
 
@@ -221,6 +278,71 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
         <div class="extras">
           <a href="microplastics-policy-risk-assessment.html">Read the full paper</a>
           <span class="chip">15 min read</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="coursework">
+      <div class="meta"><span class="when">UH Mānoa</span><span class="label">Term paper</span></div>
+      <div class="body">
+        <h3>When Good Intentions Meet Bad Geochemistry: Synthesizing the Drivers Behind Bangladesh’s Arsenic Catastrophe</h3>
+        <p class="cite">Velasquez, E. J. Final term paper.</p>
+        <p class="desc">Traces how millions of tubewells, installed to prevent waterborne disease, ended up releasing arsenic that the Bengal Basin’s sediments had held for thousands of years. Covers three release pathways (pyrite oxidation, microbial iron reduction and phosphate displacement) and why mitigation has kept falling short.</p>
+        <div class="extras">
+          <a href="bangladesh-arsenic-geochemistry.html">Read the full paper</a>
+          <span class="chip">16 min read</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="coursework">
+      <div class="meta"><span class="when">UH Mānoa</span><span class="label">Essay</span></div>
+      <div class="body">
+        <h3>The Ethical Limitations of Utilitarianism in Water Scarcity Solutions</h3>
+        <p class="cite">Velasquez, E. J. GES 311, Essay 2.</p>
+        <p class="desc">Argues that utilitarian cost-benefit thinking favors short-term economic gain and falls hardest on marginalized communities, using Cape Town and Chennai as cases. Proposes a reworked version that builds in sustainability and social justice.</p>
+        <div class="extras">
+          <a href="utilitarianism-water-scarcity.html">Read the full essay</a>
+          <span class="chip">4 min read</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="coursework">
+      <div class="meta"><span class="when">UH Mānoa</span><span class="label">Essay</span></div>
+      <div class="body">
+        <h3>Climate Policy and the Ethics of Imagination</h3>
+        <p class="cite">Velasquez, E. J. Course essay.</p>
+        <p class="desc">Makes the case that climate policy is a moral obligation, especially for the Global North, and that shared imagination is what lets people cooperate at scale. Uses the European Union’s approach as the model and the United States as the counterexample.</p>
+        <div class="extras">
+          <a href="climate-policy-ethics-of-imagination.html">Read the full essay</a>
+          <span class="chip">4 min read</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="coursework">
+      <div class="meta"><span class="when">UH Mānoa</span><span class="label">Essay</span></div>
+      <div class="body">
+        <h3>Hawaiʻi’s Clean Energy Transition: Reliability, Affordability and Equity</h3>
+        <p class="cite">Velasquez, E. J. Course essay.</p>
+        <p class="desc">Looks at what it will take for Hawaiʻi to reach 100% clean energy by 2045, from firm renewables like geothermal to the cost of switching for low-income households, fossil fuel workers and Indigenous communities. Kauaʻi’s publicly owned grid is the example.</p>
+        <div class="extras">
+          <a href="hawaii-clean-energy-transition.html">Read the full essay</a>
+          <span class="chip">4 min read</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="work" data-kind="coursework">
+      <div class="meta"><span class="when">UH Mānoa</span><span class="label">Essay</span></div>
+      <div class="body">
+        <h3>Biocultural Restoration: Integrating Science, Ethics, and Indigenous Knowledge for Ecosystem Resilience</h3>
+        <p class="cite">Velasquez, E. J. Course essay.</p>
+        <p class="desc">Argues that a “management plan” for an ecosystem preserve on Oʻahu should be framed as biocultural restoration, with non-native species, soil monitoring and Kanaka Maoli stewardship values considered together.</p>
+        <div class="extras">
+          <a href="biocultural-restoration.html">Read the full essay</a>
+          <span class="chip">4 min read</span>
         </div>
       </div>
     </article>
@@ -255,7 +377,7 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
       <div class="meta"><span class="when">Draft</span><span class="label">Research proposal</span></div>
       <div class="body">
         <h3>Hemp Cultivation in Hawaiʻi: A Research Proposal</h3>
-        <p class="cite">Velasquez, E. J. Course draft. The original is untitled.</p>
+        <p class="cite">Velasquez, E. J. Course draft.</p>
         <p class="desc">An early plan to study hemp as a sustainable fabric and crop for Hawaiʻi. Sets out the environmental case, the economics and the fit with the Hawaiian ethos of mālama ʻāina, and names the readers it is written for: residents, policymakers and local fashion businesses.</p>
         <div class="extras">
           <a href="hemp-research-proposal.html">Read the full proposal</a>
@@ -278,7 +400,12 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
       <div class="body">
         <h3>SEA-PHAGES bacteriophage isolation and genomic annotation</h3>
         <p class="cite">UH Mānoa. Advisors: A. Culley, S. Donachie, M. Porter.</p>
-        <p class="desc">Isolated bacteriophages from soil by plaque assay and imaged them by TEM. Annotated the genomes of Microbacterium phage Casino and Arthrobacter phage Sourignavong with Glimmer, GeneMark, PECAAN and Phamerator.</p>
+        <p class="desc">Isolated bacteriophages from soil by plaque assay and imaged them by TEM. Annotated the genomes of Microbacterium phage Casino and Arthrobacter phage Sourignavong with Glimmer, GeneMark, PECAAN and Phamerator. Both genomes were published in 2025.</p>
+        <div class="extras">
+          <span class="chip hi">Published 2025</span>
+          <a href="https://doi.org/10.1128/mra.00018-25" target="_blank" rel="noopener">Phage Casino: Microbiology Resource Announcements</a>
+          <a href="https://doi.org/10.17912/micropub.biology.001462" target="_blank" rel="noopener">Phage Sourignavong: microPublication Biology</a>
+        </div>
       </div>
     </article>
 
@@ -324,9 +451,18 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
     </ul>
   </section>
 
+  <section class="recog" id="press" aria-labelledby="press-h">
+    <div class="section-head"><h2 id="press-h">In the news</h2></div>
+    <ul>
+      <li><span class="when">May 2026</span><div><strong><a href="https://www.hawaii.edu/news/2026/05/11/velasquez-from-mozambique-to-manoa/" target="_blank" rel="noopener">From Mozambique to Mānoa: Graduate bridges continents through science and culture</a></strong><br><span>UH News, University of Hawaiʻi System</span></div></li>
+      <li><span class="when">Jul 2023</span><div><strong><a href="https://bcssmz.org/emily-review-scientific-training-program/" target="_blank" rel="noopener">“A life-changing experience”: Emily Velasquez’s review of her scientific training program</a></strong><br><span>Bazaruto Center for Scientific Studies</span></div></li>
+      <li><span class="when">Video</span><div><strong><a href="https://www.facebook.com/MarineBioinvasions/videos/emily-velasquez-one-of-our-travel-awardees/1119822887008883/" target="_blank" rel="noopener">Emily Velasquez, one of our travel awardees</a></strong><br><span>Marine Bioinvasions, on Facebook</span></div></li>
+    </ul>
+  </section>
+
   <section class="contact" id="contact" aria-labelledby="contact-h">
     <h2 id="contact-h">Want to read more?</h2>
-    <p>Anything marked “Read the full” opens on this site. The honors thesis and any other paper are available on request. Send a note and I will reply with whatever you would like to see.</p>
+    <p>Anything marked “Read the full” opens on this site. The honors thesis is on ScholarSpace. For anything else, send a note and I will reply with whatever you would like to see.</p>
     <div class="mailrow">
       <code id="email">emilyjosefinavelasquez@gmail.com</code>
       <button type="button" id="copy">Copy address</button>
@@ -334,7 +470,8 @@ footer { margin-top: 40px; font-family: var(--mono); font-size: 0.75rem; color: 
     </div>
     <div class="links">
       <a href="https://www.linkedin.com/in/emily-josefina-velasquez-701a15279" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://scholarspace.manoa.hawaii.edu/items/b99d3bec-2e2e-4319-9d6a-14fba53a3055" target="_blank" rel="noopener">Galápagos paper on ScholarSpace</a>
+      <a href="https://scholarspace.manoa.hawaii.edu/items/b77f4bcc-5ad6-43c3-afba-48086dce26d9" target="_blank" rel="noopener">Honors thesis on ScholarSpace</a>
+      <a href="https://scholarspace.manoa.hawaii.edu/items/b99d3bec-2e2e-4319-9d6a-14fba53a3055" target="_blank" rel="noopener">Galápagos paper, first version, on ScholarSpace</a>
     </div>
   </section>
 
